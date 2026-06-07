@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Portfolio Y Khoa - Đỗ Ngọc Minh Ánh</title>
+  <meta name="description" content="Digital Portfolio học phần Nhập môn Công nghệ số &amp; AI - Đỗ Ngọc Minh Ánh, MSV 25100121, Y khoa, Trường Đại học Y Dược – ĐHQGHN">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==================== STICKY NAVBAR ==================== -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <div class="brand-logo">MA</div>
+      <h3>Minh Ánh · Portfolio</h3>
+    </div>
+    <nav class="nav-menu">
+      <a href="#intro"      class="nav-item active" id="nav-intro">🏠 Trang chủ</a>
+      <a href="#practices"  class="nav-item" id="nav-practices">📁 Các bài thực hành</a>
+      <a href="#reflection" class="nav-item" id="nav-reflection">📈 Học tập &amp; Phản tư</a>
+      <a href="#skills"     class="nav-item" id="nav-skills">💡 Bài học &amp; Kỹ năng</a>
+      <a href="#conclusion" class="nav-item" id="nav-conclusion">✨ Tổng kết</a>
+    </nav>
+  </header>
+
+  <!-- ==================== LAYOUT CONTAINER ==================== -->
+  <div class="layout-container">
+
+    <!-- ==================== LEFT COLUMN: PROFILE CARD ==================== -->
+    <aside class="profile-column">
+      <div class="profile-sticky-card">
+        <div class="avatar-container">
+          <img class="profile-avatar" src="assets/avatar.png" alt="Đỗ Ngọc Minh Ánh Avatar">
+          <div class="avatar-glow"></div>
+        </div>
+        <h2>Đỗ Ngọc Minh Ánh</h2>
+        <p class="student-id">MSV: 25100121 · Lớp VNU1001</p>
+        <div class="badge-container">
+          <span class="profile-badge major-badge">Y khoa (General Medicine)</span>
+          <span class="profile-badge institution-badge">Trường Đại học Y Dược - ĐHQGHN</span>
+        </div>
+        
+        <div class="profile-card-footer">
+          <div class="profile-card-status">
+            <span class="status-indicator"></span>
+            <span class="status-text">UMP-VNU · E252026</span>
+          </div>
+          <div style="margin-top: 4px; font-weight: 500;">Học kỳ II · 2026</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ==================== RIGHT COLUMN: MAIN SECTIONS ==================== -->
+    <main class="content-column">
+
+      <!-- ==================== TAB 1: INTRO ==================== -->
+      <section class="section active" id="intro">
+        <div class="hero-card">
+          <div class="grid-lines"></div>
+          <div class="eyebrow-badge">
+            <span class="pulse-dot"></span>
+            <span>Digital Portfolio · Nhập môn Công nghệ số &amp; AI · UMP-VNU</span>
+          </div>
+          <h1>Y Khoa Lâm Sàng &amp; Sự Chuyển Dịch Y Tế Số</h1>
+          
+          <div class="lead-bio">
+            <p>Chào mừng mọi người đã ghé thăm không gian học tập số của em - Đỗ Ngọc Minh Ánh, sinh viên ngành Y khoa tại Trường Đại học Y Dược, Đại học Quốc gia Hà Nội!</p>
+            <p>Y học lâm sàng không chỉ là câu chuyện của ống nghe, bệnh án hay những ca trực đêm căng thẳng, mà còn là hành trình đi tìm câu trả lời chính xác nhất để bảo vệ sự sống con người. Trong kỷ nguyên chuyển đổi số, dữ liệu y khoa từ các hệ thống theo dõi sức khỏe từ xa (Telemedicine), các mô hình dự đoán lâm sàng sử dụng trí tuệ nhân tạo (AI) đang dần trở thành trợ thủ đắc lực giúp bác sĩ chẩn đoán sớm và quản lý bệnh lý mãn tính hiệu quả hơn.</p>
+            <p>Digital Portfolio này chính là cuốn nhật ký ghi lại hành trình em tiếp cận, thực hành và phát triển các kỹ năng số cần thiết trong học phần VNU1001. Từ việc quản lý tệp học liệu y khoa, khai thác thông tin học thuật thực chứng, cho đến thiết kế quy trình y tế thông minh hỗ trợ đồng bào vùng cao, đây đều là những viên gạch đầu tiên giúp em chuẩn bị hành trang trở thành một bác sĩ hiện đại, sẵn sàng thích ứng với làn sóng công nghệ số toàn cầu.</p>
+          </div>
+
+          <div class="intro-grid">
+            <div class="intro-box">
+              <span class="box-icon">🩺</span>
+              <h4>Y khoa Thực chứng</h4>
+              <p>Khai thác và đánh giá nguồn tài liệu học thuật đáng tin cậy trên PubMed, PMC để ứng dụng vào y học chứng cứ lâm sàng.</p>
+            </div>
+            <div class="intro-box">
+              <span class="box-icon">💻</span>
+              <h4>Quy trình Y tế số</h4>
+              <p>Mô hình hóa hệ thống telemedicine, tối ưu hóa quy trình sàng lọc và chăm sóc bệnh nhân tự động ở khu vực khó khăn.</p>
+            </div>
+            <div class="intro-box">
+              <span class="box-icon">🧠</span>
+              <h4>AI Y sinh học</h4>
+              <p>Nghiên cứu ứng dụng AI vào dự đoán xu hướng bệnh lý nội khoa, tối ưu hóa câu lệnh hỗ trợ nghiên cứu khoa học có trách nhiệm.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hồ sơ cá nhân & định hướng -->
+        <div class="about-me-container">
+          <div class="about-me-header">
+            <div class="header-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            </div>
+            <h3>Hồ sơ học tập &amp; Định hướng phát triển</h3>
+            <div class="active-line"></div>
+          </div>
+          
+          <div class="learning-objective-box">
+            <h5>🎯 Mục tiêu học tập môn Nhập môn Công nghệ số &amp; AI</h5>
+            <p>Mục tiêu học tập môn Nhập môn công nghệ số là trang bị cho em những kiến thức và kỹ năng số cơ bản , giúp em sử dụng hiệu quả các công cụ công nghệ , khai thác thông tin một cách khoa học , ứng dụng AI vào học tập có trách nhiệm và sẵn sàng thích nghi với môi trường học tập , làm việc trong thời đại số . Hơn thế nữa, với tư cách là một sinh viên khối ngành Y tế , em mong muốn vận dụng các kỹ năng số và công cụ AI để tìm kiếm tài liệu y học , quản lý thông tin học tập , hỗ trợ nghiên cứu khoa học , nâng cao hiệu quả học tập và ứng dụng công nghệ số và AI vào công việc của bản thân trong tương lai .</p>
+          </div>
+
+          <div class="about-me-grid">
+            <div class="about-me-card">
+              <div class="about-icon">📚</div>
+              <span class="card-tag tag-coral">Sở thích</span>
+              <h4>Nghiên cứu &amp; Đọc sách Y học</h4>
+              <p>Em thích đọc các nghiên cứu lâm sàng về cơ chế nội tiết (như kháng insulin), tìm hiểu về quy trình điều trị tăng huyết áp cộng đồng và theo dõi các tiến bộ công nghệ y học mới.</p>
+            </div>
+            <div class="about-me-card">
+              <div class="about-icon">🛠️</div>
+              <span class="card-tag tag-sage">Kỹ năng số</span>
+              <h4>Tối ưu Prompt &amp; Tổ chức</h4>
+              <p>Tập trung nghiên cứu kỹ nghệ viết prompt y khoa có cấu trúc, sử dụng các công cụ làm việc nhóm trực tuyến hiệu quả và tổ chức dữ liệu nghiên cứu khoa học logic.</p>
+            </div>
+            <div class="about-me-card">
+              <div class="about-icon">🚀</div>
+              <span class="card-tag tag-emerald">Định hướng tương lai</span>
+              <h4>Bác sĩ Y học số năng động</h4>
+              <p>Em định hướng trở thành một bác sĩ Y khoa có tư duy đổi mới sáng tạo, biết tận dụng công nghệ telemedicine và trí tuệ nhân tạo để nâng cao hiệu quả khám chữa bệnh cộng đồng.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 2: PRACTICES ==================== -->
+      <section class="section" id="practices">
+        
+        <!-- BÀI 1 -->
+        <article class="task-card">
+          <div class="task-head">
+            <span>01</span>
+            <div>
+              <h2>Thực hành Bài 1: Quản lý Tệp tin &amp; Thư mục</h2>
+              <p>Xây dựng hệ thống lưu trữ học liệu y khoa cá nhân hóa trên máy tính — kỹ năng số cơ bản để tổ chức thông tin học tập ngăn nắp.</p>
+            </div>
+          </div>
+          <div class="section-subtitle">
+            <span class="subtitle-icon">📝</span>
+            <h4>Quy trình 12 bước thực hành hệ thống</h4>
+          </div>
+          <div class="process-flow">
+            <div class="step-card">
+              <div class="step-num">01</div>
+              <p><strong>Mở File Explorer:</strong> Nhấn tổ hợp phím <code>Windows + E</code> hoặc nhấp vào biểu tượng thư mục màu vàng trên thanh tác vụ.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">02</div>
+              <p><strong>Truy cập ổ đĩa:</strong> Nhấp chọn This PC, vào một ổ đĩa trống (ví dụ: ổ D: hoặc E:). Nếu chỉ có ổ C:, hãy vào thư mục Documents.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">03</div>
+              <p><strong>Tạo thư mục gốc:</strong> Chuột phải vào khoảng trống -> chọn <code>New &gt; Folder</code>. Đặt tên thư mục là <code>ThucHanh_DoNgocMinhAnh</code>. Nhấn Enter.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">04</div>
+              <p><strong>Vào thư mục:</strong> Nhấp đúp chuột để mở thư mục <code>ThucHanh_DoNgocMinhAnh</code>.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">05</div>
+              <p><strong>Tạo tệp văn bản:</strong> Nhấp chuột phải vào khoảng trống -> <code>New &gt; Text Document</code>. Đặt tên mặc định là <code>GhiChu.txt</code>. Nhấn Enter.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">06</div>
+              <p><strong>Đổi tên tệp tin:</strong> Nhấp chuột phải vào tệp <code>GhiChu.txt</code> -> chọn <code>Rename</code>. Đổi tên thành <code>GhiChuQuanTrong.txt</code>. Nhấn Enter.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">07</div>
+              <p><strong>Tạo thư mục con:</strong> Trong thư mục gốc, nhấp chuột phải -> <code>New &gt; Folder</code>. Đặt tên thư mục con là <code>TaiLieu</code>.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">08</div>
+              <p><strong>Sao chép tệp tin:</strong> Nhấp chuột phải vào tệp <code>GhiChuQuanTrong.txt</code> -> chọn <code>Copy</code>. Nhấp đúp mở thư mục <code>TaiLieu</code>, chuột phải chọn <code>Paste</code>.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">09</div>
+              <p><strong>Di chuyển tệp tin:</strong> Quay lại thư mục gốc, tạo tệp <code>DiChuyen.txt</code>. Chuột phải vào tệp -> chọn <code>Cut</code>. Vào thư mục <code>TaiLieu</code>, chuột phải chọn <code>Paste</code>.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">10</div>
+              <p><strong>Xóa tệp tin:</strong> Trong thư mục <code>TaiLieu</code>, nhấp chuột phải vào tệp <code>GhiChuQuanTrong.txt</code> -> chọn <code>Delete</code>. Tệp được đưa vào Recycle Bin.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">11</div>
+              <p><strong>Xóa vĩnh viễn:</strong> Chọn tệp <code>DiChuyen.txt</code>, nhấn giữ phím <code>Shift</code> và nhấn phím <code>Delete</code>. Hệ thống hiện cảnh báo, chọn Yes.</p>
+            </div>
+            <div class="step-card">
+              <div class="step-num">12</div>
+              <p><strong>Khôi phục tệp:</strong> Nhấp đúp biểu tượng Recycle Bin trên Desktop. Tìm tệp <code>GhiChuQuanTrong.txt</code> đã xóa, nhấp chuột phải và chọn <code>Restore</code>.</p>
+            </div>
+          </div>
+
+          <div class="section-subtitle">
+            <span class="subtitle-icon">📂</span>
+            <h4>Cấu trúc thư mục sau khi thực hiện</h4>
+          </div>
+          <div class="terminal-box">
+            <div class="term-header">
+              <div class="term-dot red"></div>
+              <div class="term-dot yellow"></div>
+              <div class="term-dot green"></div>
+            </div>
+            <pre class="folder-tree">D:\
+└── ThucHanh_DoNgocMinhAnh/
+    ├── GhiChuQuanTrong.txt (Tệp gốc sau khi khôi phục)
+    └── TaiLieu/
+        └── GhiChuQuanTrong.txt (Tệp sao chép)</pre>
+          </div>
+
+          <div class="section-subtitle">
+            <span class="subtitle-icon">💡</span>
+            <h4>Bài học kinh nghiệm rút ra</h4>
+            <p style="margin-left: 10px; font-size: 0.85rem; color: var(--text-secondary);">Thực hành quản lý tệp tin một cách có hệ thống giúp em biết cách tổ chức học liệu y khoa khoa học; nắm vững phím tắt nâng cao để tăng năng suất làm việc; đồng thời nhận thức được tầm quan trọng của việc sao lưu dữ liệu y khoa lâm sàng tránh thất thoát.</p>
+          </div>
+
+          <a class="action-btn" href="docs/w1.pdf" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Tải Báo cáo Bài 1 (.pdf)
+          </a>
+        </article>
+
+        <!-- BÀI 2 -->
+        <article class="task-card">
+          <div class="task-head">
+            <span>02</span>
+            <div>
+              <h2>Thực hành Bài 2: Đánh giá Nguồn Thông tin Học thuật</h2>
+              <p>Tìm kiếm nâng cao và kiểm chứng tài liệu y học thực chứng về đề tài: Kháng insulin và vai trò trong bệnh đái tháo đường type 2.</p>
+            </div>
+          </div>
+          
+          <div class="research-intro">
+            <h4>Tổng quan đề tài &amp; Truy vấn tìm kiếm nâng cao</h4>
+            <p>Em lựa chọn chủ đề <strong>"Kháng insulin và vai trò trong bệnh đái tháo đường type 2"</strong>. Kháng insulin là cơ chế bệnh sinh trung tâm dẫn đến đái tháo đường type 2, liên quan mật thiết đến các hội chứng chuyển hóa và biến chứng tim mạch nguy hiểm. Để có cơ sở dữ liệu y học vững chắc, em đã sử dụng các cú pháp tìm kiếm học thuật trên PubMed và Google Scholar:</p>
+            <div class="query-block">
+              <strong>Cú pháp truy vấn tìm kiếm nâng cao:</strong><br>
+              <code>("insulin resistance" OR "insulin sensitivity") AND "type 2 diabetes mellitus" AND "pathophysiology" AND "HOMA2"</code>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <caption><span class="caption-badge">Bảng tổng hợp</span> Phân loại và đánh giá độ tin cậy của 11 nguồn tài liệu học thuật tiêu biểu</caption>
+              <thead>
+                <tr>
+                  <th>Nguồn tài liệu / Tác giả</th>
+                  <th>Loại tài liệu</th>
+                  <th>Nơi xuất bản / Tạp chí</th>
+                  <th>Phương pháp nghiên cứu</th>
+                  <th>Cập nhật</th>
+                  <th>Độ tin cậy</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Accili, D., et al. (2025)</strong></td>
+                  <td>Tổng quan khoa học (Review)</td>
+                  <td>Nature Reviews Endocrinology</td>
+                  <td>Tổng hợp cơ chế phân tử tế bào y khoa</td>
+                  <td>2025</td>
+                  <td><span class="rating-badge rating-vhigh">Xuất sắc (5/5)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>StatPearls (2023)</strong></td>
+                  <td>Tổng quan y khoa cập nhật</td>
+                  <td>NCBI StatPearls Publishing</td>
+                  <td>Tổng hợp kiến thức lâm sàng</td>
+                  <td>2023</td>
+                  <td><span class="rating-badge rating-vhigh">Rất cao (5/5)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Smith, J., et al. (2025)</strong></td>
+                  <td>Bài báo khoa học chuyên ngành</td>
+                  <td>Journal of Clinical Medicine</td>
+                  <td>Phân tích lâm sàng bệnh nhân chạy thận</td>
+                  <td>2025</td>
+                  <td><span class="rating-badge rating-vhigh">Rất cao (5/5)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Brown, T., et al. (2024)</strong></td>
+                  <td>Nghiên cứu lâm sàng</td>
+                  <td>Diabetes Research and Clinical Practice</td>
+                  <td>So sánh dung nạp insulin ở nhóm bệnh nhân</td>
+                  <td>2024</td>
+                  <td><span class="rating-badge rating-vhigh">Rất cao (5/5)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Yang, Y., et al. (2024)</strong></td>
+                  <td>Bài tổng quan tế bào</td>
+                  <td>Frontiers in Endocrinology</td>
+                  <td>Đánh giá các mô hình tế bào thực nghiệm</td>
+                  <td>2024</td>
+                  <td><span class="rating-badge rating-high">Cao (4.5/5)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Nguyễn Văn A, et al. (2023)</strong></td>
+                  <td>Nghiên cứu thực nghiệm y học</td>
+                  <td>Tạp chí Khoa học Hồng Bàng</td>
+                  <td>Nghiên cứu kháng insulin qua chỉ số HOMA2</td>
+                  <td>2023</td>
+                  <td><span class="rating-badge rating-high">Khá cao (4/5)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Trần Văn B, et al. (2023)</strong></td>
+                  <td>Nghiên cứu cắt ngang</td>
+                  <td>Tạp chí Y học Việt Nam</td>
+                  <td>Khảo sát cắt ngang bệnh nhân tiền đái tháo đường</td>
+                  <td>2023</td>
+                  <td><span class="rating-badge rating-high">Khá cao (4/5)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Lê Văn C, et al. (2023)</strong></td>
+                  <td>Nghiên cứu bệnh án</td>
+                  <td>Tạp chí Y học Việt Nam</td>
+                  <td>Khảo sát kháng insulin ở bệnh nhân sau ghép thận</td>
+                  <td>2023</td>
+                  <td><span class="rating-badge rating-high">Khá cao (4/5)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Phạm Văn D, et al. (2024)</strong></td>
+                  <td>Nghiên cứu thực nghiệm</td>
+                  <td>Tạp chí Y Dược học Quân sự</td>
+                  <td>Đo lường nồng độ Adiponectin huyết thanh</td>
+                  <td>2024</td>
+                  <td><span class="rating-badge rating-high">Khá cao (4/5)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>arXiv Preprint (2025)</strong></td>
+                  <td>Bản thảo nghiên cứu AI (Preprint)</td>
+                  <td>arXiv.org</td>
+                  <td>Thử nghiệm mô hình dự đoán AI (chưa phản biện)</td>
+                  <td>2025</td>
+                  <td><span class="rating-badge rating-med">Trung bình (3/5)</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Wikipedia (2024)</strong></td>
+                  <td>Nguồn thông tin mở</td>
+                  <td>Wikipedia tiếng Anh</td>
+                  <td>Tổng hợp thông tin cộng đồng tự do</td>
+                  <td>2024</td>
+                  <td><span class="rating-badge rating-low">Thấp (2/5)</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="section-subtitle">
+            <span class="subtitle-icon">💡</span>
+            <h4>Bài học kinh nghiệm rút ra</h4>
+            <p style="margin-left: 10px; font-size: 0.85rem; color: var(--text-secondary);">Qua bài thực hành, em nhận ra sự khác biệt lớn về độ tin cậy giữa các nguồn thông tin. Nguồn quốc tế có phản biện (như Nature, Pubmed) đạt điểm tối đa nhờ quy trình kiểm duyệt khắt khe, trong khi các preprints chưa phản biện (arXiv) hay nguồn mở (Wikipedia) chỉ nên dùng để tham khảo nhanh bối cảnh mà không dùng làm bằng chứng khoa học chính.</p>
+          </div>
+
+          <a class="action-btn" href="docs/w2.pdf" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Tải Báo cáo Bài 2 (.pdf)
+          </a>
+        </article>
+
+        <!-- BÀI 3 -->
+        <article class="task-card">
+          <div class="task-head">
+            <span>03</span>
+            <div>
+              <h2>Thực hành Bài 3: Kỹ nghệ viết Prompt AI (Prompt Engineering)</h2>
+              <p>Thực nghiệm tối ưu hóa kết quả phản hồi của AI phục vụ biên soạn tài liệu học tập và ôn tập môn Sinh học.</p>
+            </div>
+          </div>
+          <p class="lead-text">Kỹ năng viết câu lệnh đóng vai trò quan trọng khi khai thác tri thức từ AI. Em đã thực nghiệm tối ưu hóa prompt qua 3 tác vụ Sinh học cốt lõi (Xem chi tiết bảng đối sánh hiệu năng prompt tại tab <b>Bài học &amp; Kỹ năng</b>):</p>
+
+          <div class="principles-container">
+            <div class="principle-item">
+              <h5>1. Tác vụ 1: Tóm tắt bài đọc học thuật</h5>
+              <p>Tối ưu hóa prompt từ câu lệnh thô sơ thành prompt có cấu trúc rõ ràng (Ý chính, Các luận điểm quan trọng, Ý nghĩa học thuật) giúp AI tóm tắt tài liệu sinh học cô đọng, dễ hiểu cho sinh viên năm nhất.</p>
+            </div>
+            <div class="principle-item">
+              <h5>2. Tác vụ 2: Giải thích khái niệm (Chọn lọc tự nhiên)</h5>
+              <p>Sử dụng kỹ thuật <strong>Role Prompting</strong> (đóng vai Giáo viên Sinh học lớp 12) yêu cầu giải thích theo 5 phần: Định nghĩa, Cơ chế hoạt động, Ví dụ thực tế, Lỗi hiểu sai thường gặp, và Mẹo ghi nhớ lâu.</p>
+            </div>
+            <div class="principle-item">
+              <h5>3. Tác vụ 3: Tạo câu hỏi ôn tập (Quang hợp)</h5>
+              <p>Thiết kế prompt phân hóa độ khó (4 câu nhận biết, 4 câu thông hiểu, 4 câu vận dụng) kèm đáp án giải thích chi tiết bám sát chương trình Sinh học THPT giúp học sinh dễ dàng ôn tập.</p>
+            </div>
+            <div class="principle-item">
+              <h5>4. Nguyên tắc cốt lõi rút ra</h5>
+              <p>Hiệu quả của prompt nằm ở sự rõ ràng, bối cảnh (context), vai trò (role) và định dạng đầu ra (format). Việc chia nhỏ nhiệm vụ và tối ưu hóa qua từng lần thử giúp AI phản hồi chính xác y khoa/sinh học.</p>
+            </div>
+          </div>
+
+          <a class="action-btn" href="docs/w3.pdf" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Tải Báo cáo Bài 3 (.pdf)
+          </a>
+        </article>
+
+        <!-- BÀI 4 -->
+        <article class="task-card">
+          <div class="task-head">
+            <span>04</span>
+            <div>
+              <h2>Thực hành Bài 4: Hợp tác số &amp; Quản lý Dự án</h2>
+              <p>Vận hành dự án nhóm trực tuyến "Sài Gòn - Nhịp Sống Xanh 2026" với vai trò cộng tác viên nội dung và thiết kế.</p>
+            </div>
+          </div>
+          
+          <p class="lead-text">Em tham gia vào dự án nhóm với vai trò phụ trách <strong>Tìm tài liệu tham khảo, Thiết kế slide và Lập dàn ý báo cáo</strong>. Nhóm em đã thiết lập bộ công cụ cộng tác trực tuyến để tối ưu hóa hiệu suất làm việc trong vòng 1 tuần:</p>
+
+          <div class="tools-usage-grid">
+            <div class="tool-card trello">
+              <h5>📋 Trello &amp; Phân rã Đầu việc</h5>
+              <p>Tạo các thẻ công việc riêng cho bản thân như: "Tìm tài liệu tham khảo", "Thiết kế slide", "Lập dàn ý". Đặt deadline rõ ràng và liên tục cập nhật trạng thái thẻ vào Thứ Hai, Thứ Tư, Thứ Sáu hàng tuần.</p>
+            </div>
+            <div class="tool-card gdocs">
+              <h5>📝 Google Docs &amp; Chế độ Đề xuất</h5>
+              <p>Cùng soạn thảo nội dung báo cáo trực tiếp. Để tránh ghi đè dữ liệu hoặc xóa nhầm bài của nhau, nhóm thống nhất chuyển sang chế độ "Đề xuất" (Suggesting) khi muốn góp ý hoặc chỉnh sửa chéo.</p>
+            </div>
+            <div class="tool-card gdrive">
+              <h5>📂 Google Drive &amp; Chuẩn đặt tên</h5>
+              <p>Thiết lập cây thư mục 2 cấp: Thư mục gốc "Dự án nhập môn công nghệ số và AI", bên trong gồm 3 thư mục con: <code>01_Tai_lieu_nghien_cuu</code>, <code>02_Ban_thao_Noi_dung</code>, và <code>03_Hinh_anh_minh_chung</code>. Tên tệp đặt theo quy tắc <code>[Nguoi_lam]_[Ten_File]</code>.</p>
+            </div>
+            <div class="tool-card discord">
+              <h5>💬 Discord &amp; Kênh Ghim Thông tin</h5>
+              <p>Kênh liên lạc chính của nhóm. Để hạn chế tình trạng trôi tin nhắn quan trọng của giảng viên, em đã đề xuất lập kênh riêng <code>#Thong-bao-quan-trong</code> chỉ dùng để ghim các yêu cầu và lịch họp của nhóm.</p>
+            </div>
+          </div>
+
+          <div class="section-subtitle">
+            <span class="subtitle-icon">💡</span>
+            <h4>Phân tích thách thức và Giải pháp cá nhân</h4>
+            <p style="margin-left: 10px; font-size: 0.85rem; color: var(--text-secondary);">
+              <strong>Thách thức thời gian:</strong> Lịch học trên lớp dày đặc dẫn đến việc em đôi khi quên cập nhật tiến độ Trello. ➔ <i>Giải pháp:</i> Cài ứng dụng Trello trên điện thoại, đồng bộ lịch thông báo nhắc nhở mỗi sáng.<br>
+              <strong>Thách thức tương tác:</strong> Việc cùng sửa file gây chồng chéo nội dung. ➔ <i>Giải pháp:</i> Đề xuất chế độ Suggesting giúp kiểm soát 100% các sửa đổi trước khi chấp nhận vào bản chính thức.
+            </p>
+          </div>
+
+          <a class="action-btn" href="docs/w4.pdf" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Tải Báo cáo Bài 4 (.pdf)
+          </a>
+        </article>
+
+        <!-- BÀI 5 -->
+        <article class="task-card">
+          <div class="task-head">
+            <span>05</span>
+            <div>
+              <h2>Thực hành Bài 5: AI Tạo sinh trong Sáng tạo Nội dung</h2>
+              <p>Ứng dụng AI tạo sinh hỗ trợ xây dựng chiến dịch truyền thông: "SÀI GÒN - NHỊP SỐNG XANH 2026".</p>
+            </div>
+          </div>
+          
+          <p class="lead-text">Em đã ứng dụng sự phối hợp của 3 công cụ AI tạo sinh khác nhau để thiết kế ấn phẩm truyền thông (Chiến dịch Infographic và bài viết Tạp chí số chuyên sâu) hướng đến lối sống bền vững của Gen Z tại TP.HCM năm 2026:</p>
+
+          <div class="process-flow">
+            <div class="step-card">
+              <div class="step-num">01</div>
+              <div>
+                <p><strong>Chiến lược &amp; Nội dung (Google Gemini):</strong></p>
+                <p style="font-size: 0.76rem; color: var(--text-secondary); margin-top: 4px;">Sử dụng Role-play prompt đóng vai chuyên gia nội dung bền vững để lên dàn ý infographic tập trung vào 3 trụ cột: Di chuyển điện, Giảm nhựa và Không gian xanh. Cá nhân em đã thực hiện kiểm chứng (Fact-check) số liệu y tế/môi trường thực tế của Việt Nam năm 2025-2026 và chuyển đổi văn phong học thuật sang ngôn ngữ Sài Gòn gần gũi.</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <div class="step-num">02</div>
+              <div>
+                <p><strong>Hình ảnh &amp; Concept (DALL-E 3):</strong></p>
+                <p style="font-size: 0.76rem; color: var(--text-secondary); margin-top: 4px;">Tạo ảnh nền chủ đạo (Hero Image) phong cảnh tương lai của Sài Gòn năm 2026 với Landmark 81 làm nền, tích hợp các mảng vườn thẳng đứng (vertical gardens), pin năng lượng mặt trời và xe buýt điện chạy trên đường phố vào giờ vàng (golden hour) ấm áp.</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <div class="step-num">03</div>
+              <div>
+                <p><strong>Thiết kế &amp; Bố cục (Canva AI):</strong></p>
+                <p style="font-size: 0.76rem; color: var(--text-secondary); margin-top: 4px;">Sắp xếp hình ảnh và số liệu vào khung thiết kế infographic. Đóng góp cá nhân của em bao gồm việc tự điều chỉnh gam màu, độ đậm nhạt của ảnh nền để làm nổi bật phần chữ viết, căn chỉnh bố cục cân đối và chèn thêm các hiệu ứng trực quan sinh động.</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <div class="step-num">04</div>
+              <div>
+                <p><strong>Vai trò của Con người (Emotional Touch):</strong></p>
+                <p style="font-size: 0.76rem; color: var(--text-secondary); margin-top: 4px;">AI đóng vai trò như một bộ lọc ý tưởng và trợ lý đắc lực giúp chuyển dịch vai trò của người sáng tạo từ "người thực thi" sang "director" điều phối. Tuy nhiên, chỉ có con người mới có thể thổi hồn vào tác phẩm bằng cảm xúc thực tế và hiểu rõ các sắc thái văn hóa địa phương đặc thù.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="creative-comparison">
+            <div class="compare-box">
+              <h5>🤖 Trợ lực từ AI tạo sinh</h5>
+              <ul>
+                <li>Tạo nhanh cấu trúc nội dung và gợi ý các đề mục lôi cuốn Gen Z.</li>
+                <li>Vẽ phối cảnh môi trường phức tạp chỉ trong vài phút.</li>
+                <li>Gợi ý các mẫu template bố cục trực quan nhanh chóng.</li>
+              </ul>
+            </div>
+            <div class="compare-box">
+              <h5>👩‍⚕️ Giá trị sáng tạo cá nhân (Đóng góp thực)</h5>
+              <ul>
+                <li>Kiểm chứng số liệu thực tế thay thế số liệu giả định của AI.</li>
+                <li>Việt hóa văn phong, chuyển "TP.HCM" thành "Sài Gòn" để tạo sự thân thuộc.</li>
+                <li>Căn chỉnh màu sắc, cân đối tỷ lệ chữ và hình ảnh đảm bảo thẩm mỹ chuyên môn.</li>
+              </ul>
+            </div>
+          </div>
+
+          <a class="action-btn" href="docs/w5.pdf" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Tải Báo cáo Bài 5 (.pdf)
+          </a>
+        </article>
+
+        <!-- BÀI 6 -->
+        <article class="task-card">
+          <div class="task-head">
+            <span>06</span>
+            <div>
+              <h2>Thực hành Bài 6: Đạo đức Học thuật &amp; Liêm chính số</h2>
+              <p>Tìm hiểu quy định sử dụng AI học đường và thực hành viết nghị luận văn phong học thuật có trích dẫn nguồn minh bạch.</p>
+            </div>
+          </div>
+
+          <div class="plagiarism-types">
+            <div class="plagiarism-card danger">
+              <h5>🔴 Khái niệm gian lận học thuật bằng AI</h5>
+              <p>Là việc người học sao chép nguyên văn nội dung do mô hình AI tạo sinh cung cấp rồi nộp trực tiếp dưới tên cá nhân mà không qua quá trình tư duy, phản biện, kiểm chứng thông tin hay điều chỉnh văn phong bản thân.</p>
+            </div>
+            <div class="plagiarism-card warning">
+              <h5>🟡 Chính sách sử dụng AI của nhà trường</h5>
+              <p>UMP-VNU và ĐHQGHN khuyến khích sinh viên tiếp cận công nghệ số nhưng nhấn mạnh tính trung thực học thuật: AI chỉ hỗ trợ gợi ý dàn ý, tham khảo ý tưởng; người học chịu trách nhiệm 100% về tính chính xác khoa học của nội dung.</p>
+            </div>
+            <div class="plagiarism-card">
+              <h5>🟠 Quyền sở hữu trí tuệ &amp; Trích dẫn</h5>
+              <p>Nội dung do AI tạo ra là sự tổng hợp từ nhiều nguồn dữ liệu. Việc sử dụng chúng mà không ghi nguồn hoặc không kiểm tra tính xác thực y khoa dễ dẫn đến vi phạm quy định, đạo văn hoặc lan truyền thông tin sai lệch.</p>
+            </div>
+            <div class="plagiarism-card">
+              <h5>🟢 Thực nghiệm nghị luận "Ảnh hưởng của AI đối với HS-SV"</h5>
+              <p>Em sử dụng ChatGPT để gợi ý ý tưởng và dàn ý. Sau đó, em tự mình viết lại toàn bộ nội dung, lược bỏ các phần lặp ý, hiệu chỉnh giọng văn mượt mà và trích dẫn tài liệu tham khảo theo đúng quy chuẩn học thuật.</p>
+            </div>
+          </div>
+
+          <a class="action-btn" href="docs/w6.pdf" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Tải Báo cáo Bài 6 (.pdf)
+          </a>
+        </article>
+
+        <!-- BÀI 7 -->
+        <article class="task-card">
+          <div class="task-head">
+            <span>07</span>
+            <div>
+              <h2>Thực hành Bài 7: Thiết kế Quy trình Khám bệnh từ xa</h2>
+              <p>Xây dựng quy trình theo dõi sức khỏe và điều trị tăng huyết áp cho đồng bào xã miền núi có sự hỗ trợ của các công cụ công nghệ số và AI.</p>
+            </div>
+          </div>
+          
+          <div class="research-intro">
+            <h4>Giới thiệu quy trình y tế thông minh</h4>
+            <p>Nhằm khắc phục khó khăn về địa lý và thiếu hụt bác sĩ chuyên khoa tại các vùng cao, em đã thiết kế **Quy trình khám bệnh từ xa cho bệnh nhân tăng huyết áp tại xã miền núi**. Quy trình được tối ưu hóa bằng việc tích hợp các thiết bị đeo IoT thông minh và các hệ thống AI hỗ trợ ra quyết định lâm sàng (CDSS) giúp kiểm soát huyết áp liên tục, ngăn ngừa biến chứng đột quỵ.</p>
+          </div>
+
+          <!-- Flowchart images extracted from docx -->
+          <div class="section-subtitle">
+            <span class="subtitle-icon">🩺</span>
+            <h4>Sơ đồ quy trình trực quan (Trích xuất từ báo cáo thực tế)</h4>
+          </div>
+          <div class="flowchart-wrapper">
+            <div class="flowchart-card">
+              <img class="flowchart-img" src="assets/w7_img2.jpg" alt="Quy trình Đăng ký & Sàng lọc ban đầu">
+              <h5>1. Đăng ký &amp; Sàng lọc</h5>
+              <p>Bệnh nhân tương tác qua Chatbot AI để sàng lọc tiền sử bệnh lý và ghi nhận triệu chứng ban đầu.</p>
+            </div>
+            <div class="flowchart-card">
+              <img class="flowchart-img" src="assets/w7_img1.jpg" alt="Đo chỉ số huyết áp IoT & Cảnh báo">
+              <h5>2. Đo huyết áp &amp; Cảnh báo</h5>
+              <p>Máy đo huyết áp thông minh truyền dữ liệu IoT lên cloud; AI Alert tự động báo động đỏ nếu chỉ số tăng vọt.</p>
+            </div>
+            <div class="flowchart-card">
+              <img class="flowchart-img" src="assets/w7_img3.jpg" alt="Hội chẩn bác sĩ CDSS & Theo dõi sau khám">
+              <h5>3. Hội chẩn CDSS &amp; Nhắc thuốc</h5>
+              <p>Hệ thống CDSS hỗ trợ bác sĩ kê đơn thuốc; AI nhắc lịch uống thuốc và tái khám dài hạn cho bệnh nhân.</p>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <caption><span class="caption-badge">Bản đồ công nghệ</span> Phân tích vai trò các công cụ AI trong từng khâu của quy trình y tế số</caption>
+              <thead>
+                <tr>
+                  <th>Khâu thực hiện</th>
+                  <th>Công cụ AI áp dụng</th>
+                  <th>Vai trò cụ thể trong quy trình điều trị</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>1. Đăng ký và sàng lọc ban đầu</strong></td>
+                  <td>Chatbot AI sàng lọc</td>
+                  <td>Tự động hỏi triệu chứng (đau đầu, chóng mặt), tiền sử dùng thuốc để phân loại bệnh nhân trước khi khám.</td>
+                </tr>
+                <tr>
+                  <td><strong>2. Đo và ghi nhận dữ liệu</strong></td>
+                  <td>Thiết bị đo huyết áp thông minh IoT</td>
+                  <td>Tự động đo và gửi chỉ số huyết áp, nhịp tim của bệnh nhân lên hệ thống trung tâm qua mạng di động.</td>
+                </tr>
+                <tr>
+                  <td><strong>3. Phân tích dữ liệu y tế</strong></td>
+                  <td>Medical AI Analytics Platform</td>
+                  <td>Phân tích xu hướng chỉ số huyết áp theo thời gian thực để đánh giá mức độ nguy cơ lâm sàng.</td>
+                </tr>
+                <tr>
+                  <td><strong>4. Cảnh báo nguy cơ cấp tính</strong></td>
+                  <td>AI Alert System</td>
+                  <td>Gửi cảnh báo khẩn cấp tức thì cho bệnh nhân và nhân viên y tế cơ sở khi phát hiện huyết áp tăng vọt bất thường.</td>
+                </tr>
+                <tr>
+                  <td><strong>5. Hỗ trợ bác sĩ chẩn đoán</strong></td>
+                  <td>Clinical Decision Support System (CDSS)</td>
+                  <td>Tổng hợp bệnh án điện tử, biểu đồ huyết áp để hỗ trợ bác sĩ chuyên khoa đưa ra phác đồ điều trị từ xa chính xác.</td>
+                </tr>
+                <tr>
+                  <td><strong>6. Theo dõi sau khám</strong></td>
+                  <td>AI Monitoring Platform</td>
+                  <td>Theo dõi lâu dài, tự động nhắc nhở bệnh nhân uống thuốc đúng giờ và lên lịch hẹn tái khám.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="section-subtitle">
+            <span class="subtitle-icon">⚠️</span>
+            <h4>Thách thức triển khai thực tế tại Việt Nam &amp; Giải pháp đề xuất</h4>
+          </div>
+          <div class="process-flow">
+            <div class="step-card">
+              <div class="step-num">01</div>
+              <div>
+                <p><strong>Thách thức hạ tầng Internet và thiết bị còn hạn chế:</strong></p>
+                <p style="font-size: 0.76rem; color: var(--text-secondary); margin-top: 4px;">Sóng 4G tại các vùng sâu vùng xa còn chập chờn; bệnh nhân nghèo không có smartphone hoặc thiết bị thông minh. ➔ <i>Giải pháp:</i> Mở rộng hạ tầng viễn thông 4G/5G; trang bị máy đo huyết áp thông minh tại các trạm y tế xã; hỗ trợ thiết bị đo cho người cao tuổi thông qua các chương trình y tế công cộng.</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <div class="step-num">02</div>
+              <div>
+                <p><strong>Thách thức thao tác kỹ thuật của người dân lớn tuổi:</strong></p>
+                <p style="font-size: 0.76rem; color: var(--text-secondary); margin-top: 4px;">Bệnh nhân lớn tuổi gặp khó khăn khi dùng ứng dụng di động hoặc tương tác với chatbot. ➔ <i>Giải pháp:</i> Thiết kế giao diện chatbot tối giản, hỗ trợ tiếng nói địa phương và nhận diện bằng giọng nói; có sự đồng hành hỗ trợ đo của nhân viên y tế thôn bản trong giai đoạn đầu.</p>
+              </div>
+            </div>
+          </div>
+
+          <a class="action-btn" href="docs/w7.docx" download>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            Tải Báo cáo Bài 7 (.docx)
+          </a>
+        </article>
+
+      </section>
+
+      <!-- ==================== TAB 3: REFLECTION ==================== -->
+      <section class="section" id="reflection">
+        <div class="reflection-box">
+          <h2>🏥 Học tập &amp; Phản tư chuyên sâu ngành Y khoa</h2>
+          <p class="reflection-lead">Môn học Nhập môn Công nghệ số và Ứng dụng Trí tuệ Nhân tạo (VNU1001) đã mở ra cho em một góc nhìn hoàn toàn mới về sự giao thoa mạnh mẽ giữa y học lâm sàng và công nghệ thông tin.</p>
+          
+          <div class="reflection-grid">
+            <div class="reflect-card">
+              <h4>🩺 Chuyển đổi số trong khám chữa bệnh lâm sàng</h4>
+              <p>Y học hiện đại không còn chỉ dừng lại ở kinh nghiệm thực hành cá nhân. Với sự hỗ trợ của các bệnh án điện tử (EHR), hệ thống hội chẩn trực tuyến (Telemedicine) và các thiết bị IoT theo dõi sức khỏe, người bác sĩ có thể thu thập dữ liệu chỉ số sinh tồn của bệnh nhân liên tục, hỗ trợ chẩn đoán chính xác và cá nhân hóa phác đồ điều trị từ xa.</p>
+            </div>
+            <div class="reflect-card">
+              <h4>🧬 Trí tuệ nhân tạo (AI) và đạo đức y khoa số</h4>
+              <p>Các mô hình AI hỗ trợ đắc lực trong phân tích hình ảnh y học (chụp X-quang, MRI) hay dự đoán nguy cơ đề kháng insulin ở bệnh đái tháo đường. Tuy nhiên, AI chỉ đóng vai trò hỗ trợ chẩn đoán (CDSS). Bác sĩ y khoa phải luôn giữ vững tư duy phản biện, chịu trách nhiệm cuối cùng trước mạng sống bệnh nhân và tuân thủ liêm chính học thuật/y đức.</p>
+            </div>
+            <div class="reflect-card">
+              <h4>💻 Cộng tác trực tuyến và quản trị dữ liệu y tế</h4>
+              <p>Thông qua bài tập nhóm lớn về xây dựng lối sống xanh, em hiểu rõ giá trị của các công cụ quản lý dự án (Trello, Google Drive). Trong công việc y tế tương lai, kỹ năng tổ chức hồ sơ bệnh án logic, đặt tên tệp tin khoa học và làm việc nhóm không đồng bộ sẽ giúp giảm thiểu tối đa các sai sót y khoa do giao tiếp gây ra.</p>
+            </div>
+            <div class="reflect-card">
+              <h4>🎯 Định hướng phát triển năng lực số của bản thân</h4>
+              <p>Là một bác sĩ y khoa tương lai, em cam kết không ngừng cập nhật các kỹ năng số. Em sẽ ứng dụng AI hỗ trợ tra cứu tài liệu y học có trách nhiệm, nghiên cứu sâu các giải pháp telemedicine giúp mang dịch vụ y tế chất lượng cao đến đồng bào miền núi khó khăn và luôn duy trì đạo đức nghề nghiệp cao đẹp.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 4: SKILLS ==================== -->
+      <section class="section" id="skills">
+        
+        <!-- BẢNG PROMPT ENGINEERING -->
+        <div class="task-card">
+          <div class="task-head">
+            <span>💡</span>
+            <div>
+              <h2>Kỹ năng cốt lõi: Phân tích Prompt Engineering</h2>
+              <p>Bảng đối chiếu hiệu quả thực nghiệm của 3 cấp độ prompt đối với các tác vụ học tập Sinh học của Đỗ Ngọc Minh Ánh.</p>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tác vụ</th>
+                  <th>Cấp độ</th>
+                  <th>Ví dụ câu lệnh cụ thể</th>
+                  <th>Độ chính xác</th>
+                  <th>Mức đầy đủ</th>
+                  <th>Sự rõ ràng</th>
+                  <th>Khả năng dùng</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Tác vụ 1 -->
+                <tr>
+                  <td rowspan="3"><strong>Tác vụ 1: Tóm tắt bài đọc học thuật</strong></td>
+                  <td>Cơ bản</td>
+                  <td><code>"Hãy tóm tắt đoạn văn sau."</code></td>
+                  <td>3/5</td>
+                  <td>2.5/5</td>
+                  <td>3/5</td>
+                  <td>3/5</td>
+                </tr>
+                <tr>
+                  <td>Cải tiến</td>
+                  <td><code>"Hãy tóm tắt đoạn văn sau thành khoảng 150-200 từ, giữ lại các ý chính và dùng ngôn ngữ dễ hiểu."</code></td>
+                  <td>4/5</td>
+                  <td>4/5</td>
+                  <td>4/5</td>
+                  <td>4/5</td>
+                </tr>
+                <tr>
+                  <td>Nâng cao</td>
+                  <td><code>"Bạn là một trợ lý học tập hỗ trợ sinh viên năm nhất đọc tài liệu. Hãy tóm tắt đoạn văn dưới đây theo cấu trúc: Ý chính, Các luận điểm quan trọng, Kết luận học thuật. Sử dụng thuật ngữ đơn giản..."</code></td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                </tr>
+                
+                <!-- Tác vụ 2 -->
+                <tr>
+                  <td rowspan="3"><strong>Tác vụ 2: Giải thích khái niệm khó</strong></td>
+                  <td>Cơ bản</td>
+                  <td><code>"Giải thích khái niệm chọn lọc tự nhiên."</code></td>
+                  <td>3.5/5</td>
+                  <td>3/5</td>
+                  <td>3/5</td>
+                  <td>3/5</td>
+                </tr>
+                <tr>
+                  <td>Cải tiến</td>
+                  <td><code>"Hãy giải thích khái niệm chọn lọc tự nhiên theo cách đơn giản, dễ hiểu cho học sinh THPT, có ví dụ minh họa và tránh từ quá học thuật."</code></td>
+                  <td>4/5</td>
+                  <td>4/5</td>
+                  <td>4.5/5</td>
+                  <td>4/5</td>
+                </tr>
+                <tr>
+                  <td>Nâng cao</td>
+                  <td><code>"Bạn là một giáo viên Sinh học đang ôn thi cho học sinh lớp 12. Hãy giải thích khái niệm chọn lọc tự nhiên bám sát thi THPT, trình bày theo cấu trúc: Định nghĩa, Cơ chế, Ví dụ, Lỗi hiểu sai, Mẹo ghi nhớ..."</code></td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                </tr>
+
+                <!-- Tác vụ 3 -->
+                <tr>
+                  <td rowspan="3"><strong>Tác vụ 3: Tạo câu hỏi ôn tập</strong></td>
+                  <td>Cơ bản</td>
+                  <td><code>"Hãy tạo câu hỏi ôn tập về quang hợp."</code></td>
+                  <td>3/5</td>
+                  <td>2/5</td>
+                  <td>3/5</td>
+                  <td>2.5/5</td>
+                </tr>
+                <tr>
+                  <td>Cải tiến</td>
+                  <td><code>"Hãy tạo 10 câu hỏi ôn tập về quang hợp dành cho học sinh lớp 11, gồm câu dễ, trung bình, khó và có đáp án ngắn gọn."</code></td>
+                  <td>4/5</td>
+                  <td>4/5</td>
+                  <td>4/5</td>
+                  <td>4/5</td>
+                </tr>
+                <tr>
+                  <td>Nâng cao</td>
+                  <td><code>"Bạn là giáo viên Sinh học đang biên soạn tài liệu ôn thi THPT. Hãy tạo 12 câu hỏi quang hợp chia đều 3 mức: Nhận biết, Thông hiểu, Vận dụng. Với mỗi câu trình bày: Câu hỏi, Đáp án, Giải thích ngắn gọn..."</code></td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                  <td>5/5</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- BẢNG ĐÁNH GIÁ NGUỒN BÀI 2 -->
+        <div class="task-card">
+          <div class="task-head">
+            <span>💡</span>
+            <div>
+              <h2>Đánh giá Nguồn Thông tin Học thuật (Bài tập 2)</h2>
+              <p>Chi tiết bảng phân tích độ tin cậy khoa học của 11 tài liệu về bệnh lý Kháng insulin và Đái tháo đường type 2.</p>
+            </div>
+          </div>
+          
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>STT</th>
+                  <th>Nguồn tài liệu</th>
+                  <th>Tác giả / Cơ quan</th>
+                  <th>Nơi xuất bản</th>
+                  <th>Phương pháp luận</th>
+                  <th>Cập nhật</th>
+                  <th>Độ tin cậy</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td><strong>Tạp chí Hồng Bàng</strong></td>
+                  <td>Bác sĩ, Giảng viên ĐH</td>
+                  <td>Tạp chí Khoa học Hồng Bàng</td>
+                  <td>Đo lường lâm sàng qua chỉ số HOMA2</td>
+                  <td>2023</td>
+                  <td><span class="rating-badge rating-high">Khá cao (4/5)</span></td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td><strong>Tạp chí Chợ Rẫy</strong></td>
+                  <td>Bác sĩ BV Chợ Rẫy</td>
+                  <td>Tạp chí Y học TP.HCM</td>
+                  <td>Khảo sát cắt ngang lâm sàng</td>
+                  <td>2023</td>
+                  <td><span class="rating-badge rating-high">Khá cao (4/5)</span></td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td><strong>PubMed/JCM</strong></td>
+                  <td>Nhà nghiên cứu quốc tế</td>
+                  <td>Journal of Clinical Medicine</td>
+                  <td>Phân tích lâm sàng bệnh nhân lọc máu</td>
+                  <td>2025</td>
+                  <td><span class="rating-badge rating-vhigh">Rất cao (5/5)</span></td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td><strong>Tạp chí Y học VN</strong></td>
+                  <td>Bác sĩ Quân y</td>
+                  <td>Tạp chí Y học Việt Nam</td>
+                  <td>Khảo sát cắt ngang bệnh nhân sau ghép thận</td>
+                  <td>2023</td>
+                  <td><span class="rating-badge rating-high">Khá cao (4/5)</span></td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td><strong>Y Dược Quân sự</strong></td>
+                  <td>Viện nghiên cứu y học</td>
+                  <td>Tạp chí Y Dược học Quân sự</td>
+                  <td>Xét nghiệm nồng độ Adiponectin</td>
+                  <td>2024</td>
+                  <td><span class="rating-badge rating-high">Khá cao (4/5)</span></td>
+                </tr>
+                <tr>
+                  <td>6</td>
+                  <td><strong>PMC/Diabetes</strong></td>
+                  <td>Nhóm tác giả quốc tế</td>
+                  <td>Diabetes Research &amp; Clinical Practice</td>
+                  <td>Nghiên cứu so sánh nhóm đối chứng</td>
+                  <td>2024</td>
+                  <td><span class="rating-badge rating-vhigh">Rất cao (5/5)</span></td>
+                </tr>
+                <tr>
+                  <td>7</td>
+                  <td><strong>arXiv Preprint</strong></td>
+                  <td>Nhà khoa học máy tính</td>
+                  <td>arXiv.org</td>
+                  <td>Thử nghiệm mô hình dự đoán AI (chưa phản biện)</td>
+                  <td>2025</td>
+                  <td><span class="rating-badge rating-med">Trung bình (3/5)</span></td>
+                </tr>
+                <tr>
+                  <td>8</td>
+                  <td><strong>StatPearls</strong></td>
+                  <td>Hội đồng bác sĩ lâm sàng</td>
+                  <td>NCBI StatPearls</td>
+                  <td>Tổng hợp hướng dẫn phác đồ điều trị</td>
+                  <td>2023</td>
+                  <td><span class="rating-badge rating-vhigh">Rất cao (5/5)</span></td>
+                </tr>
+                <tr>
+                  <td>9</td>
+                  <td><strong>Y học lâm sàng</strong></td>
+                  <td>Bác sĩ nội khoa</td>
+                  <td>Website y khoa lâm sàng</td>
+                  <td>Tổng hợp kiến thức phổ thông</td>
+                  <td>2023</td>
+                  <td><span class="rating-badge rating-med">Trung bình (3/5)</span></td>
+                </tr>
+                <tr>
+                  <td>10</td>
+                  <td><strong>Wikipedia</strong></td>
+                  <td>Cộng đồng internet</td>
+                  <td>Website Wikipedia mở</td>
+                  <td>Tổng hợp tài liệu tự do</td>
+                  <td>2024</td>
+                  <td><span class="rating-badge rating-low">Thấp (2/5)</span></td>
+                </tr>
+                <tr>
+                  <td>11</td>
+                  <td><strong>Nature Reviews</strong></td>
+                  <td>Chuyên gia nội tiết quốc tế</td>
+                  <td>Nature Reviews Endocrinology</td>
+                  <td>Bài tổng quan cơ chế bệnh sinh phân tử</td>
+                  <td>2025</td>
+                  <td><span class="rating-badge rating-vhigh">Xuất sắc (5/5)</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ==================== TAB 5: CONCLUSION ==================== -->
+      <section class="section" id="conclusion">
+        <div class="conclusion-card">
+          <h2>✨ Lời Kết &amp; Sự Tri Ân</h2>
+          <div class="conclusion-text">
+            <p>Hành trình 10 tuần trải nghiệm học phần Nhập môn Công nghệ số và AI tuy không quá dài nhưng đã trang bị cho em những tư duy cực kỳ quý báu. Với xuất phát điểm là một sinh viên Y khoa chỉ quen thuộc với các kiến thức sinh học, hóa học và giải phẫu, em đã từng cảm thấy công nghệ số và AI là những lĩnh vực vô cùng xa vời.</p>
+            <p>Tuy nhiên, thông qua các bài thực hành từ cơ bản đến nâng cao, em nhận thấy công nghệ số chính là chìa khóa để giải quyết các bài toán y tế cộng đồng quy mô lớn. Việc thiết lập quy trình khám bệnh từ xa cho bệnh nhân tăng huyết áp tại xã miền núi đã cho em thấy rõ: công nghệ có thể thu hẹp khoảng cách địa lý, mang tri thức và sự chăm sóc y tế chất lượng cao đến với những người dân vùng cao khó khăn nhất.</p>
+            <p>Em xin gửi lời cảm ơn chân thành và sâu sắc nhất đến các thầy cô giáo giảng dạy môn Nhập môn Công nghệ số tại Trường Đại học Y Dược, ĐHQGHN. Sự tận tâm, kiên nhẫn và những bài giảng khai phóng của thầy cô đã truyền cảm hứng mạnh mẽ, giúp em vượt qua những bỡ ngỡ ban đầu, rèn luyện kỹ năng số có trách nhiệm và mở rộng tầm nhìn về y tế số tương lai.</p>
+            <p>Học phần đã kết thúc, nhưng hành trình ứng dụng năng lực số vào nghiên cứu khoa học và thực hành lâm sàng của em chỉ mới bắt đầu. Em sẽ luôn ghi nhớ bộ nguyên tắc đạo đức sử dụng AI để đồng hành cùng công nghệ một cách chủ động và liêm chính.</p>
+          </div>
+
+          <div class="quote-banner">
+            <p>"Sử dụng công nghệ số thông minh là biết đồng hành cùng AI chứ không phụ thuộc vào AI."</p>
+            <span>Đỗ Ngọc Minh Ánh · Y khoa · UMP-VNU</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
